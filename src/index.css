@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* Small utilities for high-perf marquee + glass look */
+.pd-marquee {
+  will-change: transform;
+}
